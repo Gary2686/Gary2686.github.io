@@ -168,24 +168,6 @@
           "position": 1,
           "item": {
             "@type": "ScholarlyArticle",
-            "name": "殊途同歸的活躍老化：15 分鐘城市中建成環境與步行之角色",
-            "author": {
-              "@id": "https://gary2686.github.io/#person"
-            },
-            "description": "葉欲禾、謝旭昇* (2026). 殊途同歸的活躍老化：15 分鐘城市中建成環境與步行之角色. 都市與計劃",
-            "datePublished": "2026",
-            "isPartOf": {
-              "@type": "Periodical",
-              "name": "都市與計劃"
-            },
-            "creativeWorkStatus": "Submitted"
-          }
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "item": {
-            "@type": "ScholarlyArticle",
             "name": "Getting the Work Done Is Not the Same as Getting the Team There: Affordance Configurations for Team Process and Emergent States, and Pathways to Team Outcomes",
             "author": {
               "@id": "https://gary2686.github.io/#person"
@@ -201,7 +183,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 3,
+          "position": 2,
           "item": {
             "@type": "ScholarlyArticle",
             "name": "How Conversational GenAI Reconfigures Social Norms and Identity to Reduce Everyday Non-Green Behavior: A Configurational Approach",
@@ -219,7 +201,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 4,
+          "position": 3,
           "item": {
             "@type": "ScholarlyArticle",
             "name": "Active Mobility, Public Transit and Built Environments: Configurational Pathways to Active Ageing in Urban Areas",
@@ -237,7 +219,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 5,
+          "position": 4,
           "item": {
             "@type": "ScholarlyArticle",
             "name": "Eyes on the Street, Ageing in Place: Built Environment Configurations and Active Ageing",
@@ -255,7 +237,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 6,
+          "position": 5,
           "item": {
             "@type": "ScholarlyArticle",
             "name": "Investigating the Impact of CEO Paradoxical Leadership Behavior on Innovativeness in Digital Transformation",
@@ -273,7 +255,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 7,
+          "position": 6,
           "item": {
             "@type": "ScholarlyArticle",
             "name": "How to Build Your Future Workforce – Explaining the Role of Employees’ Digital Dexterity",
@@ -291,7 +273,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 8,
+          "position": 7,
           "item": {
             "@type": "ScholarlyArticle",
             "name": "Recovering trust through Showing Competence & Building Rapport: You Need to Provide Corrective Answer in Formal Tone",
@@ -309,7 +291,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 9,
+          "position": 8,
           "item": {
             "@type": "ScholarlyArticle",
             "name": "Bridging the Sustainability Gap: How Sustainable Action Resources Transform Sustainable Intentions into Action — Evidence from a Randomized Pretest–Posttest Control Group Design",
@@ -327,7 +309,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 10,
+          "position": 9,
           "item": {
             "@type": "ScholarlyArticle",
             "name": "Branching Households: A Multi-Scale Evidence on How Family Life Stages Reorder the Drivers of Residential Satisfaction",
@@ -345,7 +327,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 11,
+          "position": 10,
           "item": {
             "@type": "ScholarlyArticle",
             "name": "Factors Affecting Consumer Intention to Adopt Boutique Bags Subscription Service",
@@ -363,7 +345,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 12,
+          "position": 11,
           "item": {
             "@type": "ScholarlyArticle",
             "name": "Constructing the Quality Attributes of Online Artificial Intelligent Customer Service (AICS)",
@@ -378,6 +360,24 @@
             },
             "url": "https://doi.org/10.1080/10447318.2025.2589862",
             "identifier": "10.1080/10447318.2025.2589862"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "item": {
+            "@type": "ScholarlyArticle",
+            "name": "殊途同歸的活躍老化：15 分鐘城市中建成環境與步行之角色",
+            "author": {
+              "@id": "https://gary2686.github.io/#person"
+            },
+            "description": "葉欲禾、謝旭昇* (2026). 殊途同歸的活躍老化：15 分鐘城市中建成環境與步行之角色. 都市與計劃",
+            "datePublished": "2026",
+            "isPartOf": {
+              "@type": "Periodical",
+              "name": "都市與計劃"
+            },
+            "creativeWorkStatus": "Submitted"
           }
         },
         {
@@ -1035,6 +1035,14 @@
   }
   .lede { margin: 0 0 26px; color: var(--ink-soft); font-size: 15.5px; max-width: 70ch; }
 
+  /* the About paragraph runs the full width of the stat grid under it */
+  .lede-wide {
+    max-width: none;
+    text-align: justify;
+    text-justify: inter-word;
+    line-height: 1.8;
+  }
+
   .card {
     background: var(--surface); border: 1px solid var(--line);
     border-radius: var(--radius); padding: 22px 24px;
@@ -1083,14 +1091,32 @@
   .theme-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
   .theme {
     background: var(--surface); border: 1px solid var(--line);
-    border-radius: var(--radius); padding: 20px 20px 18px;
+    border-radius: var(--radius);
     box-shadow: var(--shadow-sm);
-    transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+    transition: box-shadow .18s ease, border-color .18s ease;
+    align-self: start;                 /* collapsed cards keep their own height */
   }
-  .theme:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); border-color: var(--line-strong); }
-  .theme .ico { width: 36px; height: 36px; border-radius: 10px; display: grid; place-items: center; margin-bottom: 12px; }
+  .theme:hover { box-shadow: var(--shadow-md); border-color: var(--line-strong); }
+  .theme > summary {
+    display: flex; align-items: center; gap: 12px;
+    padding: 15px 18px; cursor: pointer; list-style: none;
+    border-radius: var(--radius);
+    min-height: 84px;          /* one- and two-line titles collapse to the same height */
+  }
+  .theme > summary::-webkit-details-marker { display: none; }
+  .theme > summary::marker { content: ""; }
+  .theme .ico { width: 36px; height: 36px; border-radius: 10px; display: grid; place-items: center; flex: none; }
   .theme .ico svg { width: 19px; height: 19px; }
-  .theme h3 { margin: 0 0 6px; font-size: 16.5px; }
+  .theme h3 { margin: 0; font-size: 16.5px; flex: 1; min-width: 0; }
+  .theme-count {
+    flex: none; font-size: 12.5px; font-weight: 600; color: var(--muted);
+    background: var(--bg-tint); border-radius: 999px; padding: 1px 9px;
+  }
+  .theme .chev { flex: none; width: 17px; height: 17px; color: var(--muted); transition: transform .2s ease; }
+  .theme[open] .chev { transform: rotate(180deg); }
+  .theme-body { padding: 0 18px 16px; }
+  .theme[open] .theme-body { animation: themeIn .22s ease both; }
+  @keyframes themeIn { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
   .theme p { margin: 0 0 12px; font-size: 13.8px; color: var(--ink-soft); line-height: 1.6; }
   .tags { display: flex; flex-wrap: wrap; gap: 6px; }
   .tag {
@@ -1320,6 +1346,8 @@
     .role-item::before { display: none; }
     .section { padding: 46px 0; }
     .stat-grid { grid-template-columns: repeat(2, 1fr); }
+    /* justified text needs a wide measure; on a phone it just opens rivers */
+    .lede-wide { text-align: left; line-height: 1.7; }
     .theme-grid, .teach-grid, .svc-grid, .contact-grid { grid-template-columns: 1fr; }
     .copy-cite { opacity: 1; }
     .pub-list li { padding-left: 38px; font-size: 14.2px; }
@@ -1402,19 +1430,19 @@
   .stat .num { font-variant-numeric: tabular-nums; }
 
   /* ---------- theme cards become filters ---------- */
-  .theme { display: flex; flex-direction: column; cursor: pointer; }
   .theme .tags { margin-bottom: 14px; }
   .theme-cta {
-    margin-top: auto; align-self: flex-start;
+    align-self: flex-start;
     font: inherit; font-size: 13.2px; font-weight: 600; color: var(--clay);
     background: none; border: 0; padding: 0; cursor: pointer;
     display: inline-flex; align-items: center; gap: 6px;
   }
   .theme-cta svg { width: 14px; height: 14px; transition: transform .18s ease; }
   .theme:hover .theme-cta svg { transform: translateX(3px); }
-  .theme[aria-pressed="true"] {
+  .theme[data-active] {
     border-color: var(--clay); box-shadow: 0 0 0 3px var(--clay-soft), var(--shadow-md);
   }
+  .theme[data-active] .theme-count { background: var(--clay-soft); color: var(--chip-fg); }
 
   /* ---------- data viz ---------- */
   .viz {
@@ -1884,7 +1912,7 @@
     <div class="wrap">
       <p class="eyebrow">01 — About</p>
       <h2>About Gary Yu-Ho Yeh</h2>
-      <p class="lede">
+      <p class="lede lede-wide">
         Gary Yu-Ho Yeh (<span lang="zh-Hant">葉欲禾</span>) is a PhD candidate in Information Management at
         National Sun Yat-sen University and a visiting scholar in Business Information Technology at Virginia Tech.
         His research sits at the intersection of information systems, human–AI interaction and sustainability,
@@ -1956,53 +1984,89 @@
       </p>
 
       <div class="theme-grid">
-        <article class="theme" data-topic="hai" data-reveal aria-pressed="false" tabindex="0" role="button">
-          <div class="ico i-clay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a4 4 0 0 1 4 4v1a4 4 0 0 1-8 0V7a4 4 0 0 1 4-4Z"/><path d="M5 21v-1a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v1"/></svg></div>
-          <h3>Human–AI Interaction</h3>
-          <p>How people read, trust and work alongside AI agents — from teammate framing and service recovery to the tone an AI should take when it is wrong.</p>
-          <div class="tags"><span class="tag">Human–AI Interaction</span><span class="tag">Trust Repair</span><span class="tag">AI Teammates</span></div>
-          <button type="button" class="theme-cta"><span class="theme-n"></span> related publications<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-        </article>
+        <details class="theme" data-topic="hai" data-reveal>
+          <summary>
+            <div class="ico i-clay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a4 4 0 0 1 4 4v1a4 4 0 0 1-8 0V7a4 4 0 0 1 4-4Z"/><path d="M5 21v-1a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v1"/></svg></div>
+            <h3>Human–AI Interaction</h3>
+            <span class="theme-count" aria-hidden="true"></span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="theme-body">
+            <p>How people read, trust and work alongside AI agents — from teammate framing and service recovery to the tone an AI should take when it is wrong.</p>
+            <div class="tags"><span class="tag">Human–AI Interaction</span><span class="tag">Trust Repair</span><span class="tag">AI Teammates</span></div>
+            <button type="button" class="theme-cta"><span class="theme-n"></span> related publications<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+        </details>
 
-        <article class="theme" data-topic="genai" data-reveal aria-pressed="false" tabindex="0" role="button">
-          <div class="ico i-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/><circle cx="12" cy="12" r="3"/></svg></div>
-          <h3>Generative AI Services</h3>
-          <p>Designing and evaluating GenAI-enabled services — conversational agents, AI customer service quality, and AI presenters in health communication.</p>
-          <div class="tags"><span class="tag">GenAI Services</span><span class="tag">AI in Healthcare &amp; Nursing</span><span class="tag">Service Quality</span></div>
-          <button type="button" class="theme-cta"><span class="theme-n"></span> related publications<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-        </article>
+        <details class="theme" data-topic="genai" data-reveal>
+          <summary>
+            <div class="ico i-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/><circle cx="12" cy="12" r="3"/></svg></div>
+            <h3>Generative AI Services</h3>
+            <span class="theme-count" aria-hidden="true"></span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="theme-body">
+            <p>Designing and evaluating GenAI-enabled services — conversational agents, AI customer service quality, and AI presenters in health communication.</p>
+            <div class="tags"><span class="tag">GenAI Services</span><span class="tag">AI in Healthcare &amp; Nursing</span><span class="tag">Service Quality</span></div>
+            <button type="button" class="theme-cta"><span class="theme-n"></span> related publications<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+        </details>
 
-        <article class="theme" data-topic="dx" data-reveal aria-pressed="false" tabindex="0" role="button">
-          <div class="ico i-gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18"/><path d="M6 21V9l6-5 6 5v12"/><path d="M10 21v-5h4v5"/></svg></div>
-          <h3>Digital Transformation</h3>
-          <p>What makes transformation stick inside organizations: leadership logics, employees' digital dexterity, and the twin digital-and-green transformation agenda.</p>
-          <div class="tags"><span class="tag">Digital Transformation</span><span class="tag">Digital Dexterity</span><span class="tag">Leadership</span></div>
-          <button type="button" class="theme-cta"><span class="theme-n"></span> related publications<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-        </article>
+        <details class="theme" data-topic="dx" data-reveal>
+          <summary>
+            <div class="ico i-gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18"/><path d="M6 21V9l6-5 6 5v12"/><path d="M10 21v-5h4v5"/></svg></div>
+            <h3>Digital Transformation</h3>
+            <span class="theme-count" aria-hidden="true"></span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="theme-body">
+            <p>What makes transformation stick inside organizations: leadership logics, employees' digital dexterity, and the twin digital-and-green transformation agenda.</p>
+            <div class="tags"><span class="tag">Digital Transformation</span><span class="tag">Digital Dexterity</span><span class="tag">Leadership</span></div>
+            <button type="button" class="theme-cta"><span class="theme-n"></span> related publications<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+        </details>
 
-        <article class="theme" data-topic="sustain" data-reveal aria-pressed="false" tabindex="0" role="button">
-          <div class="ico i-sage"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6"/></svg></div>
-          <h3>Sustainability</h3>
-          <p>Why sustainable intentions so often fail to become sustainable action, and what resources, norms and identities close that gap for consumers and firms.</p>
-          <div class="tags"><span class="tag">Sustainable Consumption</span><span class="tag">Sustainable Business</span><span class="tag">Green Transformation</span></div>
-          <button type="button" class="theme-cta"><span class="theme-n"></span> related publications<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-        </article>
+        <details class="theme" data-topic="sustain" data-reveal>
+          <summary>
+            <div class="ico i-sage"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6"/></svg></div>
+            <h3>Sustainability</h3>
+            <span class="theme-count" aria-hidden="true"></span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="theme-body">
+            <p>Why sustainable intentions so often fail to become sustainable action, and what resources, norms and identities close that gap for consumers and firms.</p>
+            <div class="tags"><span class="tag">Sustainable Consumption</span><span class="tag">Sustainable Business</span><span class="tag">Green Transformation</span></div>
+            <button type="button" class="theme-cta"><span class="theme-n"></span> related publications<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+        </details>
 
-        <article class="theme" data-topic="urban" data-reveal aria-pressed="false" tabindex="0" role="button">
-          <div class="ico i-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 20 3 17V4l6 3m0 13 6-3m-6 3V7m6 10 6 3V7l-6-3m0 13V4"/></svg></div>
-          <h3>Urban Environments &amp; Ageing</h3>
-          <p>How built environments, public transit and active mobility shape active ageing and residential satisfaction in vehicle-dominated Asian cities.</p>
-          <div class="tags"><span class="tag">Urban Planning</span><span class="tag">Active Ageing</span><span class="tag">Active Mobility</span></div>
-          <button type="button" class="theme-cta"><span class="theme-n"></span> related publications<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-        </article>
+        <details class="theme" data-topic="urban" data-reveal>
+          <summary>
+            <div class="ico i-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 20 3 17V4l6 3m0 13 6-3m-6 3V7m6 10 6 3V7l-6-3m0 13V4"/></svg></div>
+            <h3>Urban Environments &amp; Ageing</h3>
+            <span class="theme-count" aria-hidden="true"></span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="theme-body">
+            <p>How built environments, public transit and active mobility shape active ageing and residential satisfaction in vehicle-dominated Asian cities.</p>
+            <div class="tags"><span class="tag">Urban Planning</span><span class="tag">Active Ageing</span><span class="tag">Active Mobility</span></div>
+            <button type="button" class="theme-cta"><span class="theme-n"></span> related publications<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+        </details>
 
-        <article class="theme" data-topic="method" data-reveal aria-pressed="false" tabindex="0" role="button">
-          <div class="ico i-clay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="m7 15 4-4 3 3 5-6"/></svg></div>
-          <h3>Methods</h3>
-          <p>Experimental and quasi-experimental designs paired with fuzzy-set qualitative comparative analysis (fsQCA) for configurational, rather than net-effect, explanations.</p>
-          <div class="tags"><span class="tag">fsQCA</span><span class="tag">Experimental Research</span><span class="tag">SEM</span></div>
-          <button type="button" class="theme-cta"><span class="theme-n"></span> related publications<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-        </article>
+        <details class="theme" data-topic="method" data-reveal>
+          <summary>
+            <div class="ico i-clay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="m7 15 4-4 3 3 5-6"/></svg></div>
+            <h3>Methods</h3>
+            <span class="theme-count" aria-hidden="true"></span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="theme-body">
+            <p>Experimental and quasi-experimental designs paired with fuzzy-set qualitative comparative analysis (fsQCA) for configurational, rather than net-effect, explanations.</p>
+            <div class="tags"><span class="tag">fsQCA</span><span class="tag">Experimental Research</span><span class="tag">SEM</span></div>
+            <button type="button" class="theme-cta"><span class="theme-n"></span> related publications<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+        </details>
       </div>
 
       <a class="watch-card" href="research-trends/" data-reveal>
@@ -2113,7 +2177,6 @@
       <div class="pub-group">
         <h3>Journal Articles</h3>
         <ol class="pub-list" id="journal-list">
-          <li data-type="journal" data-year="2026" data-topics="urban method" data-authors="Gary Yu-Ho Yeh|Hsu-Sheng Hsieh">葉欲禾、謝旭昇* (2026)。殊途同歸的活躍老化：15 分鐘城市中建成環境與步行之角色。《都市與計劃》 <span class="status-tag st-submitted">Submitted</span></li>
           <li data-type="journal" data-year="2026" data-topics="hai method" data-authors="Gary Yu-Ho Yeh|Jack Shih-Chieh Hsu|Hsieh-Hong Huang|Ted-Yen Hsu">Gary Yu-Ho Yeh, Jack Shih-Chieh Hsu*, Hsieh-Hong Huang, Ted-Yen Hsu (2026). Getting the Work Done Is Not the Same as Getting the Team There: Affordance Configurations for Team Process and Emergent States, and Pathways to Team Outcomes. <em>Information &amp; Management</em>. <span class="status-tag st-submitted">Submitted</span></li>
           <li data-type="journal" data-year="2026" data-topics="genai sustain method" data-authors="Hsu-Sheng Hsieh|Cheng-Ru Wei|Gary Yu-Ho Yeh">Hsu-Sheng Hsieh, Cheng-Ru Wei, Gary Yu-Ho Yeh* (2026). How Conversational GenAI Reconfigures Social Norms and Identity to Reduce Everyday Non-Green Behavior: A Configurational Approach. <em>Current Psychology</em>. <span class="status-tag st-submitted">Submitted</span></li>
           <li data-type="journal" data-year="2026" data-topics="urban method" data-authors="Gary Yu-Ho Yeh|Hsu-Sheng Hsieh">Gary Yu-Ho Yeh, Hsu-Sheng Hsieh* (2026). Active Mobility, Public Transit and Built Environments: Configurational Pathways to Active Ageing in Urban Areas. <em>Transportation</em>. <span class="status-tag st-revise">First Round Revision</span></li>
@@ -2125,6 +2188,7 @@
           <li data-type="journal" data-year="2026" data-topics="urban" data-authors="Hsu-Sheng Hsieh|Wei-Feng Chen|Gary Yu-Ho Yeh|Ching-Yi Chen|Chin-Oh Chang">Hsu-Sheng Hsieh, Wei-Feng Chen, Gary Yu-Ho Yeh, Ching-Yi Chen, Chin-Oh Chang (2026). Branching Households: A Multi-Scale Evidence on How Family Life Stages Reorder the Drivers of Residential Satisfaction. <em>Urban Studies</em>. <span class="status-tag st-submitted">Submitted</span></li>
           <li data-type="journal" data-year="2026" data-authors="Yu-Ting Chang-Chien|Jack Shih-Chieh Hsu|J. C. Cheng|Gary Yu-Ho Yeh">Chang-Chien, Y. T., Jack Shih-Chieh Hsu*, Cheng, J. C., &amp; Gary Yu-Ho Yeh (2026). Factors Affecting Consumer Intention to Adopt Boutique Bags Subscription Service. <em>Journal of Electronic Commerce Research</em>, <em>27</em>(1), 19–42. <a class="pub-url" href="https://www.jecr.org/sites/default/files/2026vol27no1_Paper2.pdf" target="_blank" rel="noopener">https://www.jecr.org/sites/default/files/2026vol27no1_Paper2.pdf</a></li>
           <li data-type="journal" data-year="2026" data-topics="hai genai" data-authors="Gary Yu-Ho Yeh|K. T. Cheng|Chao-Min Chiu|Jack Shih-Chieh Hsu|S. Y. Chien">Gary Yu-Ho Yeh, Cheng, K. T., Chao-Min Chiu, Jack Shih-Chieh Hsu*, &amp; Chien, S. Y. (2026). Constructing the Quality Attributes of Online Artificial Intelligent Customer Service (AICS). <em>International Journal of Human–Computer Interaction</em>, <em>42</em>(14), 11196–11217. <a class="pub-url" href="https://doi.org/10.1080/10447318.2025.2589862" target="_blank" rel="noopener">https://doi.org/10.1080/10447318.2025.2589862</a></li>
+          <li data-type="journal" data-year="2026" data-topics="urban method" data-authors="Gary Yu-Ho Yeh|Hsu-Sheng Hsieh">葉欲禾、謝旭昇* (2026)。殊途同歸的活躍老化：15 分鐘城市中建成環境與步行之角色。《都市與計劃》 <span class="status-tag st-submitted">Submitted</span></li>
           <li data-type="journal" data-year="2026" data-topics="genai dx method" data-authors="Gary Yu-Ho Yeh|Harry Su-Han Huang|Ryan Brading|Jack Shih-Chieh Hsu">葉欲禾、黃舒韓、雷英瑞*、徐士傑 (2026)。AI雙軸轉型下，資源與雙元能力對組織績效之影響：SEM與fsQCA整合研究。《臺大管理論叢》 <span class="status-tag st-accept">通過審核</span></li>
           <li data-type="journal" data-year="2026" data-topics="hai genai" data-authors="Min-Fang Tsai|Gary Yu-Ho Yeh|黃秋梅|吳基逞">蔡敏芳、葉欲禾*、黃秋梅、吳基逞 (2026)。護理人員修訂AI護理報告行為的驅動因素：基於動機–機會–能力模型的實證研究。《電子商務學報》，28(S)，287–310。<a class="pub-url" href="https://doi.org/10.6188/JEB.202610/SP_28.0001" target="_blank" rel="noopener">https://doi.org/10.6188/JEB.202610/SP_28.0001</a></li>
         </ol>
@@ -2586,8 +2650,12 @@
     document.querySelectorAll('.ybar').forEach(function (b) {
       b.setAttribute('aria-pressed', String(b.dataset.year === year));
     });
-    document.querySelectorAll('.tbar, .theme').forEach(function (b) {
+    document.querySelectorAll('.tbar').forEach(function (b) {
       b.setAttribute('aria-pressed', String(b.dataset.topic === activeTopic));
+    });
+    document.querySelectorAll('.theme[data-topic]').forEach(function (c) {
+      if (c.dataset.topic === activeTopic) c.setAttribute('data-active', '');
+      else c.removeAttribute('data-active');
     });
 
     if (summary) {
@@ -2721,12 +2789,16 @@
     var n = items.filter(function (li) { return hasTopic(li, t); }).length;
     var slot = card.querySelector('.theme-n');
     if (slot) slot.textContent = n;
-    if (!n) { var cta = card.querySelector('.theme-cta'); if (cta) cta.style.display = 'none'; }
-    function go() { if (n) { toggleTopic(t); focusPublications(); } }
-    card.addEventListener('click', go);
-    card.addEventListener('keydown', function (e) {
-      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); }
-    });
+    var badge = card.querySelector('.theme-count');
+    if (badge) badge.textContent = n;
+    var cta = card.querySelector('.theme-cta');
+    if (!n && cta) cta.style.display = 'none';
+    if (cta) {
+      cta.addEventListener('click', function (e) {
+        e.preventDefault();
+        if (n) { toggleTopic(t); focusPublications(); }
+      });
+    }
   });
 
   /* ---------- copy a citation ---------- */
